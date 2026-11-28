@@ -586,7 +586,7 @@ export function SiteFooter() {
               <Link href="/delivery/">Delivery Information</Link>
             </li>
             <li>
-              <Link href="/returns/">Returns &amp; Guarantee</Link>
+              <Link href="/returns/">Returns &amp; Refunds</Link>
             </li>
             <li>
               <Link href="/contact/">Contact Support</Link>

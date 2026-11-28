@@ -90,6 +90,16 @@
       "source": "/collections/bedroom/mattresses/deluxe-ortho/",
       "destination": "/collections/bedroom/mattresses/deluxe-orthopaedic-mattress/",
       "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about/",
+      "permanent": true
     }
   ],
   "rewrites": [

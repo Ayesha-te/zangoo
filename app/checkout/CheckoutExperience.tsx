@@ -677,7 +677,7 @@ export function CheckoutExperience({ stripePublishableKey }: { stripePublishable
               <label className={`${styles.option} ${styles.optionSelected}`}>
                 <input type="radio" name="delivery" defaultChecked />
                 <TruckIcon />
-                <span><strong>Free Greater London delivery</strong><small>Delivery in 3–5 working days</small></span>
+                <span><strong>Free Greater London delivery</strong><small>Doorstep delivery within 14 working days</small></span>
                 <b>FREE</b>
               </label>
               <div className={styles.collapse}>
@@ -763,7 +763,7 @@ export function CheckoutExperience({ stripePublishableKey }: { stripePublishable
                 <LockIcon /> {paying ? "Processing payment…" : freeOrder ? "Place order" : redirectMethod ? `Continue to ${redirectMethod}` : `Pay ${formatGBP(total)} securely`} {!paying ? <span aria-hidden="true">→</span> : null}
               </button>
               <p className={styles.terms}>
-                By placing your order, you agree to our <Link href="/faq/">Terms &amp; Conditions</Link>, <Link href="/contact/">Privacy Notice</Link> and <Link href="/returns/">Returns &amp; Guarantee</Link>.
+                By placing your order, you agree to our <Link href="/faq/">Terms &amp; Conditions</Link>, <Link href="/contact/">Privacy Notice</Link> and <Link href="/returns/">Returns &amp; Refunds</Link>.
               </p>
               <div className={styles.secureRow}>
                 <ShieldIcon /> <span>Secure payments:</span>

@@ -27,7 +27,7 @@ export function DeliveryReturnsPanel({ product, deliveryReturns }: { product: Ma
         ))}
       </ul>
       <p>
-        Full details: <Link href="/delivery/">Delivery Information</Link> · <Link href="/returns/">Returns &amp; Guarantee</Link>
+        Full details: <Link href="/delivery/">Delivery Information</Link> · <Link href="/returns/">Returns &amp; Refunds</Link>
       </p>
     </div>
   );
