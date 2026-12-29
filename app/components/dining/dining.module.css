@@ -207,16 +207,16 @@
   margin-top: 10px;
   justify-content: center;
   gap: 8px;
-  border-color: #1f9d55;
-  background: #fff;
-  color: #1a7f45;
+  border-color: #1f9d55 !important;
+  background: #1f9d55 !important;
+  color: #fff !important;
 }
 
 :global(html body) .whatsappButton:hover,
 :global(html body) .whatsappButton:focus-visible {
-  border-color: #1f9d55;
-  background: #1f9d55;
-  color: #fff;
+  border-color: #17804a !important;
+  background: #17804a !important;
+  color: #fff !important;
 }
 
 @media (max-width: 760px) {
