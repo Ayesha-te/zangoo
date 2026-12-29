@@ -1,3 +1,4 @@
+import { DINING_SETS_HREF, diningCards, diningProductHref } from "./diningCards";
 import { orthoMattressProducts } from "./mattressProducts";
 
 export const navLinks = [
@@ -11,7 +12,7 @@ export const navLinks = [
 
 export const collections = [
   { name: "Bedroom", slug: "bedroom", count: "310 products", className: "cc-bedroom", kind: "bed", badge: "Mattress Sale", description: "Shop UK-made orthopaedic and pocket spring mattresses now, with beds, bedside tables and more bedroom furniture planned for future collections." },
-  { name: "Dining", slug: "dining", count: "158 products", className: "cc-dining", kind: "dining", badge: "Coming Soon", description: "Dining furniture is coming soon, including tables, chairs, benches and practical dining-room storage." },
+  { name: "Dining", slug: "dining", count: "20 products", className: "cc-dining", kind: "dining", badge: "New In", description: "Explore our new dining sets, from compact 2-seater and folding sets to round, extending and 6-seater dining tables with matching chairs. Benches, dining chairs and dining tables are coming soon." },
   { name: "Lighting", slug: "lighting", count: "117 products", className: "cc-lighting", kind: "lamp", badge: "Coming Soon", description: "Our lighting collection is coming soon, with floor lamps, pendants, table lamps and lighting for modern interiors." },
   { name: "Living Room", slug: "living-room", count: "220 products", className: "cc-living", kind: "sofa", badge: "Coming Soon", description: "Our Living Room collection is coming soon, with sofas, lounge chairs, media units and furniture for comfortable everyday living." },
 ] as const;
@@ -37,8 +38,13 @@ export const collectionCategories = [
   {
     label: "Dining",
     href: "/collections/dining/",
-    badge: "Coming Soon",
+    badge: "New In",
     groups: [
+      {
+        label: "Dining Sets",
+        href: DINING_SETS_HREF,
+        products: diningCards.map((product) => ({ label: product.shortName, href: diningProductHref(product.slug) })),
+      },
       { label: "Benches", href: "/collections/dining/benches/" },
       { label: "Dining Chairs", href: "/collections/dining/chairs/" },
       { label: "Dining Tables", href: "/collections/dining/tables/" },
@@ -65,6 +71,10 @@ export const collectionCategories = [
     ],
   },
 ] as const;
+
+/** Collections and subcategories that are open (the rest show "Coming Soon"). */
+export const LIVE_COLLECTIONS: readonly string[] = ["Bedroom", "Dining"];
+export const LIVE_GROUP_HREFS: readonly string[] = ["/collections/bedroom/mattresses/", DINING_SETS_HREF];
 
 export const collectionMenu = collections.map((collection) => ({
   label: collection.name,

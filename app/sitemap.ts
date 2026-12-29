@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getStoreCatalog } from "@/app/lib/woocommerce/catalog";
 import { getBlogPosts } from "@/app/data/wordpressBlog";
+import { DINING_SETS_HREF, diningCards, diningProductHref } from "@/app/data/diningCards";
 
 // /sitemap.xml for search engines, generated at build time from the live catalogue and blog,
 // so new mattresses and posts are listed automatically.
@@ -25,6 +26,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     page("/collections/bedroom/", 0.8),
     page("/collections/bedroom/mattresses/", 0.9, "daily"),
     ...products.map((product) => page(`/collections/bedroom/mattresses/${product.slug}/`, 0.9, "daily")),
+    page("/collections/dining/", 0.8),
+    page(DINING_SETS_HREF, 0.8),
+    ...diningCards.map((product) => page(diningProductHref(product.slug), 0.7)),
     page("/blog/", 0.6),
     ...posts
       .filter((post) => post.slug)

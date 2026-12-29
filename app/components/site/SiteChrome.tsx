@@ -4,7 +4,7 @@ import { type FormEvent, type MouseEvent, useEffect, useRef, useState } from "re
 import { flushSync } from "react-dom";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { collectionCategories, footerMainLinks, footerSocialLinks, navLinks } from "@/app/data/home";
+import { LIVE_COLLECTIONS, LIVE_GROUP_HREFS, collectionCategories, footerMainLinks, footerSocialLinks, navLinks } from "@/app/data/home";
 import { useFavorites } from "@/app/components/favorites/FavoritesProvider";
 import { CartPreview } from "@/app/components/cart/CartPreview";
 import { NavSearch } from "@/app/components/site/NavSearch";
@@ -344,12 +344,12 @@ export function SiteHeader() {
                         <ul className="mega-links" role="list">
                           {collectionCategories.map((item) => (
                             <li
-                              className={`mega-category${openDesktopCategory === item.label ? " open" : ""}${item.label !== "Bedroom" ? " is-disabled" : ""}`}
+                              className={`mega-category${openDesktopCategory === item.label ? " open" : ""}${!LIVE_COLLECTIONS.includes(item.label) ? " is-disabled" : ""}`}
                               key={item.label}
-                              onMouseEnter={() => item.label === "Bedroom" && setOpenDesktopCategory(item.label)}
-                              onFocus={() => item.label === "Bedroom" && setOpenDesktopCategory(item.label)}
+                              onMouseEnter={() => LIVE_COLLECTIONS.includes(item.label) && setOpenDesktopCategory(item.label)}
+                              onFocus={() => LIVE_COLLECTIONS.includes(item.label) && setOpenDesktopCategory(item.label)}
                             >
-                              {item.label === "Bedroom" ? (
+                              {LIVE_COLLECTIONS.includes(item.label) ? (
                                 <Link className="mega-link" href={item.href}>
                                   <span className="mega-link-copy">
                                     <strong>{item.label}</strong>
@@ -377,8 +377,8 @@ export function SiteHeader() {
                             <>
                               <ul className="mega-products" role="list">
                                 {desktopCategory.groups.map((group) => (
-                                  <li className={`mega-product-group${group.label === "Mattresses" ? "" : " is-disabled"}`} key={group.label}>
-                                    {group.label === "Mattresses" ? (
+                                  <li className={`mega-product-group${LIVE_GROUP_HREFS.includes(group.href) ? "" : " is-disabled"}`} key={group.label}>
+                                    {LIVE_GROUP_HREFS.includes(group.href) ? (
                                       <Link href={group.href}>{group.label}</Link>
                                     ) : (
                                       <>
@@ -472,16 +472,16 @@ export function SiteHeader() {
                   <ul className="mob-sub-links" role="list" aria-label="Collection subcategories">
                     {collectionCategories.map((item) => (
                       <li
-                        className={`mob-category-card${item.label === "Bedroom" ? "" : " is-disabled"}${openMobileCategory === item.label ? " is-open" : ""}`}
+                        className={`mob-category-card${LIVE_COLLECTIONS.includes(item.label) ? "" : " is-disabled"}${openMobileCategory === item.label ? " is-open" : ""}`}
                         key={item.label}
                       >
                         <div className="mob-category-btn">
                           <Link
                             href={item.href}
                             className="mob-category-label"
-                            aria-disabled={item.label !== "Bedroom"}
+                            aria-disabled={!LIVE_COLLECTIONS.includes(item.label)}
                             onClick={(event) => {
-                              if (item.label !== "Bedroom") event.preventDefault();
+                              if (!LIVE_COLLECTIONS.includes(item.label)) event.preventDefault();
                               else setMenuOpen(false);
                             }}
                           >
@@ -491,12 +491,12 @@ export function SiteHeader() {
                           <button
                             className="mob-category-meta"
                             type="button"
-                            disabled={item.label !== "Bedroom"}
+                            disabled={!LIVE_COLLECTIONS.includes(item.label)}
                             aria-label={`Toggle ${item.label} subcategories`}
                             aria-expanded={openMobileCategory === item.label}
                             onPointerEnter={(event) => {
                               // Mouse users: hovering the badge opens the subcategories (touch taps toggle instead).
-                              if (event.pointerType !== "mouse" || item.label !== "Bedroom" || openMobileCategory === item.label) return;
+                              if (event.pointerType !== "mouse" || !LIVE_COLLECTIONS.includes(item.label) || openMobileCategory === item.label) return;
                               hoverOpenedAt.current = Date.now();
                               setOpenMobileCategory(item.label);
                               setOpenMobileGroup(null);
@@ -508,9 +508,9 @@ export function SiteHeader() {
                               setOpenMobileGroup(null);
                             }}
                           >
-                            <em className={item.label === "Bedroom" ? "is-active" : undefined}>
+                            <em className={LIVE_COLLECTIONS.includes(item.label) ? "is-active" : undefined}>
                               {item.badge}
-                              {item.label === "Bedroom" ? (
+                              {LIVE_COLLECTIONS.includes(item.label) ? (
                                 <svg className="mob-category-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" /></svg>
                               ) : null}
                             </em>
@@ -519,7 +519,7 @@ export function SiteHeader() {
                         {openMobileCategory === item.label ? (
                           <ul className="mob-product-links" role="list" aria-label={`${item.label} products`}>
                             {item.groups.map((group) => {
-                              const isLiveGroup = group.label === "Mattresses";
+                              const isLiveGroup = LIVE_GROUP_HREFS.includes(group.href);
                               return (
                                 <li className={isLiveGroup ? undefined : "is-disabled"} key={group.label}>
                                   {isLiveGroup ? (

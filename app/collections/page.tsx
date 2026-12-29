@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { collectionCategories, collections } from "@/app/data/home";
+import { diningCards } from "@/app/data/diningCards";
+import { LIVE_COLLECTIONS, collectionCategories, collections } from "@/app/data/home";
 import { getStoreCatalog } from "@/app/lib/woocommerce/catalog";
 import { CollapsibleIntro } from "@/app/components/site/CollapsibleIntro";
 import { Breadcrumbs, SiteFooter, SiteHeader } from "@/app/components/site/SiteChrome";
@@ -14,13 +15,13 @@ function categoryCount(slug: string) {
 
 export const metadata: Metadata = {
   title: "Collections | OrthoBedroom",
-  description: "Browse OrthoBedroom collections by room, including bedroom mattresses, living room furniture, dining pieces, and lighting.",
+  description: "Browse OrthoBedroom collections by room, including bedroom mattresses and dining sets, with living room furniture and lighting coming soon.",
 };
 
 export default async function CollectionsPage() {
   // Counts come from the live catalogue and the menu data, so they stay right as products are added.
   const { products } = await getStoreCatalog();
-  const intro = `Explore our furniture collections by room. Our Bedroom collection is live with ${products.length} UK-made orthopaedic and pocket spring mattresses in single, double and king sizes, while Dining, Lighting and Living Room collections are coming soon.`;
+  const intro = `Explore our furniture collections by room. Our Bedroom collection is live with ${products.length} UK-made orthopaedic and pocket spring mattresses in single, double and king sizes, and our new Dining collection has ${diningCards.length} dining table and chair sets. Lighting and Living Room collections are coming soon.`;
   const introPreview = getSentencePreview(intro);
 
   return (
@@ -49,7 +50,7 @@ export default async function CollectionsPage() {
 
         <section className={styles.grid} aria-label="Furniture collection categories">
           {collections.map((collection) => {
-            const isLive = collection.name === "Bedroom";
+            const isLive = LIVE_COLLECTIONS.includes(collection.name);
 
             return (
               <article className={styles.card} id={collection.slug} key={collection.name}>
@@ -59,7 +60,7 @@ export default async function CollectionsPage() {
                   <p>{collection.description}</p>
                 </div>
                 <div className={styles.cardBottom}>
-                  {isLive ? <><span>{categoryCount(collection.slug)} categories</span><Link href={`/collections/${collection.slug}/`} aria-label={`${collection.name} collection details`}>Explore Bedroom</Link></> : null}
+                  {isLive ? <><span>{categoryCount(collection.slug)} categories</span><Link href={`/collections/${collection.slug}/`} aria-label={`${collection.name} collection details`}>Explore {collection.name}</Link></> : null}
                 </div>
               </article>
             );

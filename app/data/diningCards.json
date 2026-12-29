@@ -1,0 +1,301 @@
+[
+ {
+  "slug": "boston-marble-effect-dining-set",
+  "name": "Boston Marble Effect Dining Set with 4 or 6 Chairs – 120cm & 160cm",
+  "shortName": "Boston Dining Set",
+  "image": "/dining/boston-marble-effect-dining-set.webp",
+  "imageAlt": "Boston Marble Effect Dining Set with 4 or 6 Chairs – 120cm & 160cm, elegant london dining set showroom",
+  "seats": [
+   4,
+   6
+  ],
+  "shape": "Rectangular",
+  "tabletop": "Marble Effect & Stone",
+  "spaceSaving": null,
+  "cardSize": "120cm or 160cm",
+  "cardMaterial": "Marble effect tabletop"
+ },
+ {
+  "slug": "helsinki-folding-dining-set",
+  "name": "Helsinki Dining Set – 2-Seater Folding Dining Table with Chairs Inside",
+  "shortName": "Helsinki Dining Set",
+  "image": "/dining/helsinki-folding-dining-set.webp",
+  "imageAlt": "Helsinki Dining Set – 2-Seater Folding Dining Table with Chairs Inside, sunlit minimalist folding dining nook",
+  "seats": [
+   2
+  ],
+  "shape": null,
+  "tabletop": null,
+  "spaceSaving": "Folding & Drop Leaf",
+  "cardSize": "Folding table",
+  "cardMaterial": "MDF and rubberwood"
+ },
+ {
+  "slug": "coast-round-drop-leaf-dining-set",
+  "name": "Coast Round Drop Leaf Dining Table and Chairs",
+  "shortName": "Coast Dining Set",
+  "image": "/dining/coast-round-drop-leaf-dining-set.webp",
+  "imageAlt": "Coast Round Drop Leaf Dining Table and Chairs, elegant neutral dining room showroom",
+  "seats": [],
+  "shape": "Round",
+  "tabletop": null,
+  "spaceSaving": "Folding & Drop Leaf",
+  "cardSize": "90cm open, 55cm folded",
+  "cardMaterial": "White or grey"
+ },
+ {
+  "slug": "roxby-105cm-round-oak-dining-set",
+  "name": "Roxby Round Dining Table and 4 Chairs in Oak – 105cm",
+  "shortName": "Roxby 105cm Round Oak",
+  "image": "/dining/roxby-105cm-round-oak-dining-set.webp",
+  "imageAlt": "Roxby Round Dining Table and 4 Chairs in Oak – 105cm, warm scandinavian oak dining setting",
+  "seats": [
+   4
+  ],
+  "shape": "Round",
+  "tabletop": "Wood & Wood Effect",
+  "spaceSaving": null,
+  "cardSize": "105cm round",
+  "cardMaterial": "Oak, wood & wood effect"
+ },
+ {
+  "slug": "kobe-compact-dining-set",
+  "name": "Kobe Compact Dining Table and 4 Chairs in Grey",
+  "shortName": "Kobe Dining Set",
+  "image": "/dining/kobe-compact-dining-set.webp",
+  "imageAlt": "Kobe Compact Dining Table and 4 Chairs in Grey, elegant grey dining set in warm showroom",
+  "seats": [
+   4
+  ],
+  "shape": "Rectangular",
+  "tabletop": null,
+  "spaceSaving": null,
+  "cardSize": "Compact",
+  "cardMaterial": "Grey lacquer"
+ },
+ {
+  "slug": "roxby-extending-oak-black-dining-set",
+  "name": "Roxby Oak & Black Extending Dining Table and 4 Chairs – 80–120cm",
+  "shortName": "Roxby Extending Oak & Black",
+  "image": "/dining/roxby-extending-oak-black-dining-set.webp",
+  "imageAlt": "Roxby Oak & Black Extending Dining Table and 4 Chairs – 80–120cm, scandinavian oak dining showcase",
+  "seats": [
+   4
+  ],
+  "shape": "Rectangular",
+  "tabletop": "Wood & Wood Effect",
+  "spaceSaving": "Extending",
+  "cardSize": "80–120cm extending",
+  "cardMaterial": "Oak veneer tabletop"
+ },
+ {
+  "slug": "roxby-120cm-round-walnut-dining-set",
+  "name": "Roxby Round Walnut Dining Table and 4 Chairs – 120cm",
+  "shortName": "Roxby 120cm Round Walnut",
+  "image": "/dining/roxby-120cm-round-walnut-dining-set.webp",
+  "imageAlt": "Roxby Round Walnut Dining Table and 4 Chairs – 120cm, walnut dining set in sunlit showroom",
+  "seats": [
+   4
+  ],
+  "shape": "Round",
+  "tabletop": "Wood & Wood Effect",
+  "spaceSaving": null,
+  "cardSize": "120cm round",
+  "cardMaterial": "Walnut veneer tabletop"
+ },
+ {
+  "slug": "peru-industrial-dining-set",
+  "name": "Peru Industrial Dining Table and 4 Chairs – Oak Effect & Black, 120cm",
+  "shortName": "Peru Industrial Dining Set",
+  "image": "/dining/peru-industrial-dining-set.webp",
+  "imageAlt": "Peru Industrial Dining Table and 4 Chairs – Oak Effect & Black, 120cm, warm scandinavian dining set showroom",
+  "seats": [
+   4
+  ],
+  "shape": "Rectangular",
+  "tabletop": "Wood & Wood Effect",
+  "spaceSaving": null,
+  "cardSize": "120 × 80cm",
+  "cardMaterial": "Wild oak effect & black steel"
+ },
+ {
+  "slug": "malta-round-ceramic-dining-set",
+  "name": "Malta Round Ceramic Dining Table and 4 Celia Chairs – Black & Light Grey, 90cm",
+  "shortName": "Malta Ceramic Dining Set",
+  "image": "/dining/malta-round-ceramic-dining-set.webp",
+  "imageAlt": "Malta Round Ceramic Dining Table and 4 Celia Chairs – Black & Light Grey, 90cm, modern greige dining showroom",
+  "seats": [
+   4
+  ],
+  "shape": "Round",
+  "tabletop": "Ceramic",
+  "spaceSaving": null,
+  "cardSize": "90cm round",
+  "cardMaterial": "Black ceramic tabletop"
+ },
+ {
+  "slug": "morano-glass-dining-set",
+  "name": "Morano Glass Dining Table and 4 Carlos Chairs – 120cm, Black or White",
+  "shortName": "Morano Glass Dining Set",
+  "image": "/dining/morano-glass-dining-set.webp",
+  "imageAlt": "Morano Glass Dining Table and 4 Carlos Chairs – 120cm, Black or White, elegant black glass dining set",
+  "seats": [
+   4
+  ],
+  "shape": "Rectangular",
+  "tabletop": "Glass",
+  "spaceSaving": null,
+  "cardSize": "120cm",
+  "cardMaterial": "Glossy glass, black or white"
+ },
+ {
+  "slug": "roxby-white-dining-set",
+  "name": "Roxby White Dining Table and 2 Chairs – 120 × 80cm",
+  "shortName": "Roxby White Dining Set",
+  "image": "/dining/roxby-white-dining-set.webp",
+  "imageAlt": "Roxby White Dining Table and 2 Chairs – 120 × 80cm, scandinavian dining room with display cabinet",
+  "seats": [
+   2
+  ],
+  "shape": "Rectangular",
+  "tabletop": null,
+  "spaceSaving": null,
+  "cardSize": "120 × 80cm",
+  "cardMaterial": "White"
+ },
+ {
+  "slug": "rufford-extending-dining-set",
+  "name": "Rufford Solid Wood Extending Dining Table and 4 Chairs – Natural & Ivory",
+  "shortName": "Rufford Extending Dining Set",
+  "image": "/dining/rufford-extending-dining-set.webp",
+  "imageAlt": "Rufford Solid Wood Extending Dining Table and 4 Chairs – Natural & Ivory, warm greige dining showroom",
+  "seats": [
+   4
+  ],
+  "shape": null,
+  "tabletop": "Wood & Wood Effect",
+  "spaceSaving": "Extending",
+  "cardSize": "Butterfly leaf extension",
+  "cardMaterial": "Solid Malaysian hardwood"
+ },
+ {
+  "slug": "ibiza-batilda-dining-set",
+  "name": "Ibiza Round Pedestal Dining Table and 4 Batilda Chairs – Beige & Dark Grey",
+  "shortName": "Ibiza & Batilda Dining Set",
+  "image": "/dining/ibiza-batilda-dining-set.webp",
+  "imageAlt": "Ibiza Round Pedestal Dining Table and 4 Batilda Chairs – Beige & Dark Grey, warm scandinavian dining showroom",
+  "seats": [
+   4
+  ],
+  "shape": "Round",
+  "tabletop": null,
+  "spaceSaving": null,
+  "cardSize": "Round pedestal table",
+  "cardMaterial": "Beige table, dark grey chairs"
+ },
+ {
+  "slug": "wilma-scandinavian-dining-set",
+  "name": "Wilma Scandinavian Dining Table and 4 Grey Chairs – Oak Finish, 120cm",
+  "shortName": "Wilma Dining Set",
+  "image": "/dining/wilma-scandinavian-dining-set.webp",
+  "imageAlt": "Wilma Scandinavian Dining Table and 4 Grey Chairs – Oak Finish, 120cm, elegant oak dining set in sunlit showroom",
+  "seats": [
+   4
+  ],
+  "shape": "Rectangular",
+  "tabletop": "Wood & Wood Effect",
+  "spaceSaving": null,
+  "cardSize": "120 × 80cm",
+  "cardMaterial": "Oak finish, grey chairs"
+ },
+ {
+  "slug": "roxby-140cm-round-oak-dining-set",
+  "name": "Roxby 140cm Round Oak Dining Table and 4 Chairs",
+  "shortName": "Roxby 140cm Round Oak",
+  "image": "/dining/roxby-140cm-round-oak-dining-set.webp",
+  "imageAlt": "Roxby 140cm Round Oak Dining Table and 4 Chairs, scandinavian oak dining room",
+  "seats": [
+   4
+  ],
+  "shape": "Round",
+  "tabletop": "Wood & Wood Effect",
+  "spaceSaving": null,
+  "cardSize": "140cm round",
+  "cardMaterial": "Oak veneer tabletop"
+ },
+ {
+  "slug": "oxford-ceramic-dining-set",
+  "name": "Oxford Ceramic Dining Table and 4 Chairs – 120cm",
+  "shortName": "Oxford Ceramic Dining Set",
+  "image": "/dining/oxford-ceramic-dining-set.webp",
+  "imageAlt": "Oxford Ceramic Dining Table and 4 Chairs – 120cm, modern ivory dining set showroom",
+  "seats": [
+   4
+  ],
+  "shape": "Rectangular",
+  "tabletop": "Ceramic",
+  "spaceSaving": null,
+  "cardSize": "120 × 80cm",
+  "cardMaterial": "White, black or grey ceramic"
+ },
+ {
+  "slug": "louis-industrial-dining-set",
+  "name": "Louis Industrial Dining Table and 6 Chairs – Wood & Black Metal, 140cm",
+  "shortName": "Louis Industrial Dining Set",
+  "image": "/dining/louis-industrial-dining-set.webp",
+  "imageAlt": "Louis Industrial Dining Table and 6 Chairs – Wood & Black Metal, 140cm, warm oak dining set showroom",
+  "seats": [
+   6
+  ],
+  "shape": "Rectangular",
+  "tabletop": "Wood & Wood Effect",
+  "spaceSaving": null,
+  "cardSize": "140 × 80cm",
+  "cardMaterial": "Wood & black metal"
+ },
+ {
+  "slug": "naples-oak-veneer-dining-set",
+  "name": "Naples 140cm Oak Veneer Dining Table with 4 Beige Bouclé Chairs",
+  "shortName": "Naples Dining Set",
+  "image": "/dining/naples-oak-veneer-dining-set.webp",
+  "imageAlt": "Naples 140cm Oak Veneer Dining Table with 4 Beige Bouclé Chairs, warm modern oak dining showroom",
+  "seats": [
+   4
+  ],
+  "shape": "Rectangular",
+  "tabletop": "Wood & Wood Effect",
+  "spaceSaving": null,
+  "cardSize": "140 × 80cm",
+  "cardMaterial": "Oak veneer, beige bouclé chairs"
+ },
+ {
+  "slug": "new-york-sintered-stone-dining-set",
+  "name": "New York Sintered Stone Dining Table and 4 Velvet Chairs – 140cm",
+  "shortName": "New York Dining Set",
+  "image": "/dining/new-york-sintered-stone-dining-set.webp",
+  "imageAlt": "New York Sintered Stone Dining Table and 4 Velvet Chairs – 140cm, luxe new york dining set",
+  "seats": [
+   4
+  ],
+  "shape": "Rectangular",
+  "tabletop": "Marble Effect & Stone",
+  "spaceSaving": null,
+  "cardSize": "140 × 80cm",
+  "cardMaterial": "Sintered stone, marble effect"
+ },
+ {
+  "slug": "toronto-round-glass-dining-set",
+  "name": "Toronto Round Glass Dining Table and 4 Chairs – Light Grey Velvet, 110cm",
+  "shortName": "Toronto Dining Set",
+  "image": "/dining/toronto-round-glass-dining-set.webp",
+  "imageAlt": "Toronto Round Glass Dining Table and 4 Chairs – Light Grey Velvet, 110cm, elegant glass dining set showroom",
+  "seats": [
+   4
+  ],
+  "shape": "Round",
+  "tabletop": "Glass",
+  "spaceSaving": null,
+  "cardSize": "110cm round",
+  "cardMaterial": "Tempered glass, grey velvet chairs"
+ }
+]

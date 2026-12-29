@@ -1,0 +1,225 @@
+/* Dining sets: product pages reuse the mattress page styles (productPageWireframe.module.css); these are the extras
+   for the document text (sub-headings, lists, tables) and the dining listing. Text sizes follow the mattress pages
+   (larger on phones, per the readability overrides). */
+
+.diningPage .media {
+  aspect-ratio: auto;
+}
+
+.diningPage .media img {
+  height: auto;
+  max-height: 640px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.blocks {
+  display: grid;
+  gap: 12px;
+}
+
+:global(html body) .blocks p,
+:global(html body) .blocks li {
+  margin: 0;
+  color: var(--body);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+:global(html body) .blocks .blockHeading {
+  margin: 10px 0 0;
+  color: var(--navy);
+  font: 700 18px/1.35 var(--sans);
+}
+
+.blocks > .blockHeading:first-child {
+  margin-top: 0;
+}
+
+.blockList {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 22px;
+  list-style: disc outside;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--bdr);
+  border-radius: 8px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 400 15px/1.5 var(--sans);
+}
+
+.table th,
+.table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--bdr);
+  color: var(--body);
+  text-align: left;
+  vertical-align: top;
+}
+
+.table thead th {
+  background: #eef3f9;
+  color: var(--navy);
+  font-weight: 800;
+}
+
+.table tbody th {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.table tr:last-child th,
+.table tr:last-child td {
+  border-bottom: 0;
+}
+
+.specList {
+  display: grid;
+  margin: 0;
+}
+
+.specList div {
+  display: grid;
+  grid-template-columns: minmax(140px, 40%) 1fr;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--bdr);
+}
+
+.specList div:last-child {
+  border-bottom: 0;
+}
+
+:global(html body) .specList dt {
+  color: var(--navy);
+  font: 700 15px/1.5 var(--sans);
+}
+
+:global(html body) .specList dd {
+  margin: 0;
+  color: var(--body);
+  font: 400 15px/1.5 var(--sans);
+}
+
+.love {
+  padding: 22px;
+}
+
+.loveList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.loveList li {
+  position: relative;
+  display: grid;
+  gap: 4px;
+  padding-left: 30px;
+}
+
+.loveList li::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #3aa655 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 12px no-repeat;
+}
+
+:global(html body) .loveList strong {
+  color: var(--navy);
+  font: 700 16px/1.4 var(--sans);
+}
+
+:global(html body) .loveList span {
+  color: var(--body);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.panelText {
+  display: grid;
+}
+
+.why {
+  display: grid;
+  gap: 14px;
+}
+
+.faq :global(.lp-faq-body p) {
+  white-space: pre-line;
+}
+
+/* Listing */
+.cardFacts {
+  display: grid;
+  gap: 6px;
+  margin: 4px 0 2px;
+  padding: 0;
+  list-style: none;
+}
+
+:global(html body) .cardFacts li {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  color: var(--body);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.cardFacts li span {
+  flex: none;
+  color: var(--blue);
+}
+
+.cardImage img {
+  object-fit: cover;
+}
+
+:global(html body) .comingSoonPrice {
+  color: var(--navy);
+  font: 800 18px/1.3 var(--sans);
+}
+
+.helpLink {
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .loveList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .specList div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  :global(html body) .blocks p,
+  :global(html body) .blocks li,
+  :global(html body) .loveList span {
+    font-size: 17px;
+  }
+
+  :global(html body) .table,
+  :global(html body) .specList dt,
+  :global(html body) .specList dd,
+  :global(html body) .cardFacts li {
+    font-size: 16px;
+  }
+}

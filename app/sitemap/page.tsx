@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Breadcrumbs, SiteFooter, SiteHeader } from "@/app/components/site/SiteChrome";
 import { getStoreCatalog } from "@/app/lib/woocommerce/catalog";
 import { getBlogPosts } from "@/app/data/wordpressBlog";
+import { DINING_SETS_HREF, diningCards, diningProductHref } from "@/app/data/diningCards";
 
 export const metadata: Metadata = {
   title: "Sitemap | OrthoBedroom",
@@ -48,6 +49,9 @@ export default async function SitemapPage() {
           label: product.shortName,
           href: `/collections/bedroom/mattresses/${product.slug}/`,
         })),
+        { label: "Dining", href: "/collections/dining/" },
+        { label: "Dining Sets", href: DINING_SETS_HREF },
+        ...diningCards.map((product) => ({ label: product.shortName, href: diningProductHref(product.slug) })),
       ],
     },
     {

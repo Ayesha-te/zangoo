@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MattressCatalog } from "@/app/components/collections/MattressCatalog";
+import { DiningCatalog } from "@/app/components/dining/DiningCatalog";
+import { diningCards } from "@/app/data/diningCards";
 import { CollapsibleIntro } from "@/app/components/site/CollapsibleIntro";
 import { ProductFaq } from "@/app/components/site/ProductFaq";
 import { Breadcrumbs, SiteFooter, SiteHeader } from "@/app/components/site/SiteChrome";
@@ -52,10 +54,12 @@ export default async function CollectionProductPage({ params }: ProductPageProps
   if (!item) notFound();
 
   const isMattressRange = slug === "bedroom" && product === "mattresses";
+  const isDiningSets = slug === "dining" && product === "dining-sets";
   // WooCommerce is the source of truth; the local catalogue is used until the category has products.
   const catalog = isMattressRange ? await getStoreCatalog() : null;
-  const intro =
-    item.category.label === "Bedroom"
+  const intro = isDiningSets
+    ? `Explore ${diningCards.length} dining table and chair sets, from compact 2-seater and folding sets to round, extending and 6-seater dining sets in wood, ceramic, glass and marble-effect finishes. Prices are coming soon: message us on WhatsApp for prices, colours and availability.`
+    : item.category.label === "Bedroom"
       ? `Shop our focused range of UK-made orthopaedic mattresses in medium-to-firm, firm and extra-firm feels. Choose from single, double and king sizes, with open coil spring support and clearly listed mattress specifications.`
       : `${item.group.label} in the ${item.category.label} collection is being prepared for launch. This category page will hold product links, availability notes, and enquiry options when the range is ready.`;
   const introPreview = getSentencePreview(intro);
@@ -126,6 +130,11 @@ export default async function CollectionProductPage({ params }: ProductPageProps
               />
             </div>
           ) : null}
+          {isDiningSets ? (
+            <div className={styles.categoryImageBanner} aria-label="Dining sets category image">
+              <img src="/dining/rufford-extending-dining-set.webp" alt="Rufford solid wood extending dining table and four chairs in a warm dining room" />
+            </div>
+          ) : null}
           {introPreview.shouldCollapse ? (
             <CollapsibleIntro
               text={intro}
@@ -187,6 +196,8 @@ export default async function CollectionProductPage({ params }: ProductPageProps
             </div>
           </MattressCatalog>
         ) : null}
+
+        {isDiningSets ? <DiningCatalog products={diningCards} /> : null}
       </main>
       <SiteFooter />
     </>

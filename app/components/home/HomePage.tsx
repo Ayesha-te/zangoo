@@ -6,7 +6,7 @@ import { WelcomeCodeCard } from "@/app/components/site/WelcomeCodeCard";
 import { ChangeEvent, FormEvent, type CSSProperties, type MouseEvent, type RefObject, useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { awards, blogPosts, collectionCategories, collections, faqs, reviews } from "@/app/data/home";
+import { LIVE_COLLECTIONS, awards, blogPosts, collectionCategories, collections, faqs, reviews } from "@/app/data/home";
 import { primaryButtonClasses, secondaryButtonClasses } from "@/app/components/site/buttonClasses";
 import { SiteFooter, SiteHeader } from "@/app/components/site/SiteChrome";
 import { AwardIcon, BlogVisual } from "./Illustrations";
@@ -88,7 +88,7 @@ const remoteImages = {
   feature: "/classic%20ortho%20product%20images/classic/Classic%20Ortho%20Main.webp",
   collections: {
     "living-room": "/Coming%20soon%20card.webp",
-    dining: "/Coming%20soon%20card.webp",
+    dining: "/dining/naples-oak-veneer-dining-set.webp",
     bedroom: "/Bedroom%20card.webp",
     lighting: "/Coming%20soon%20card.webp",
   },
@@ -362,7 +362,7 @@ function Hero() {
 
 /** Real figures only: live collections show how many categories their page has; the rest are coming soon. */
 function collectionCountLabel(collection: (typeof collections)[number]) {
-  if (collection.name !== "Bedroom") return "Coming soon";
+  if (!LIVE_COLLECTIONS.includes(collection.name)) return "Coming soon";
   const groups: number = collectionCategories.find((item) => item.href === `/collections/${collection.slug}/`)?.groups.length ?? 0;
   return `${groups} ${groups === 1 ? "category" : "categories"}`;
 }
@@ -399,11 +399,11 @@ function Collections() {
             <div className="coll-grid">
               {collections.map((collection, index) => (
                 <a
-                  href={collection.name === "Bedroom" ? `/collections/${collection.slug}/` : "#"}
-                  onClick={collection.name === "Bedroom" ? undefined : (event) => event.preventDefault()}
-                  className={`cc rv${collection.name === "Bedroom" ? "" : " cc-disabled"}`}
-                  aria-disabled={collection.name === "Bedroom" ? undefined : true}
-                  tabIndex={collection.name === "Bedroom" ? undefined : -1}
+                  href={LIVE_COLLECTIONS.includes(collection.name) ? `/collections/${collection.slug}/` : "#"}
+                  onClick={LIVE_COLLECTIONS.includes(collection.name) ? undefined : (event) => event.preventDefault()}
+                  className={`cc rv${LIVE_COLLECTIONS.includes(collection.name) ? "" : " cc-disabled"}`}
+                  aria-disabled={LIVE_COLLECTIONS.includes(collection.name) ? undefined : true}
+                  tabIndex={LIVE_COLLECTIONS.includes(collection.name) ? undefined : -1}
                   aria-label={`${collection.name}, ${collectionCountLabel(collection)}`}
                   style={{ transitionDelay: `${index * 0.08}s` }}
                   key={collection.name}
@@ -413,7 +413,7 @@ function Collections() {
                     style={imageStyle(remoteImages.collections[collection.slug as keyof typeof remoteImages.collections])}
                     aria-hidden="true"
                   >
-                    <span className={`cc-badge${collection.name === "Bedroom" ? " cc-badge-live" : ""}`}>
+                    <span className={`cc-badge${LIVE_COLLECTIONS.includes(collection.name) ? " cc-badge-live" : ""}`}>
                       {collection.badge}
                     </span>
                   </div>
