@@ -192,12 +192,27 @@
 }
 
 :global(html body) .comingSoonPrice {
+  display: block;
+  margin: 12px 0 12px;
   color: var(--navy);
   font: 800 18px/1.3 var(--sans);
 }
 
-.helpLink {
-  text-decoration: none;
+/* Second card button: WhatsApp enquiry, outlined so "View Dining Set" stays the main action. */
+:global(html body) .whatsappButton {
+  margin-top: 10px;
+  justify-content: center;
+  gap: 8px;
+  border-color: #1f9d55;
+  background: #fff;
+  color: #1a7f45;
+}
+
+:global(html body) .whatsappButton:hover,
+:global(html body) .whatsappButton:focus-visible {
+  border-color: #1f9d55;
+  background: #1f9d55;
+  color: #fff;
 }
 
 @media (max-width: 760px) {
