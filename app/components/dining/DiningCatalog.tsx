@@ -176,7 +176,7 @@ export function DiningCatalog({ products, children }: { products: DiningCard[]; 
                       <li><span aria-hidden="true">✣</span>{product.cardMaterial}</li>
                     </ul>
                     <span className={styles.comingSoonPrice}>Price coming soon</span>
-                    <Link className={collections.mattressButton} href={diningProductHref(product.slug)}>
+                    <Link className={`${collections.mattressButton} ${styles.viewButton}`} href={diningProductHref(product.slug)}>
                       View Dining Set
                     </Link>
                     <a className={`${collections.mattressButton} ${styles.whatsappButton}`} href={diningEnquiryHref(product)} target="_blank" rel="noopener noreferrer">

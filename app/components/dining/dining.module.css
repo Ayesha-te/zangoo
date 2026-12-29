@@ -198,6 +198,10 @@
   font: 800 18px/1.3 var(--sans);
 }
 
+:global(html body) .viewButton {
+  justify-content: center;
+}
+
 /* Second card button: WhatsApp enquiry, outlined so "View Dining Set" stays the main action. */
 :global(html body) .whatsappButton {
   margin-top: 10px;
